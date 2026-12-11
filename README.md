@@ -1,8 +1,11 @@
 # Chess of Life
 
-A free, local-first chess application for game review, analysis of alternative moves, coaching and play against an adaptive opponent.
+A free, local-first chess application for **reviewing** games, **exploring**
+the alternatives you didn't play, **learning** with an adaptive Coach and
+**competing** against a Rival that studies how you play.
 
-Stockfish analysis, the Coach, the Rival and game history run in the browser. No account, server or subscription is required, and reviews are unlimited.
+Everything — Stockfish analysis, the Coach, the Rival, your history — runs in
+your browser. No account, no server, no subscription, no limits on reviews.
 
 > The name comes from the Tree of Life: every decision opens another possible
 > future, and every game is one path through an enormous tree. In Chess of
@@ -205,8 +208,8 @@ Key decisions:
   instance serves the whole app through a priority queue, so there are never
   competing searches; interactive work pre-empts background review.
 * **Rules**: chess.js for legal moves and notation; game termination and draw
-  claims are computed by a custom FIDE-aware layer.
-* **Board**: react-chessboard (drag and click), with custom click-to-move,
+  claims are computed by our own FIDE-aware layer.
+* **Board**: react-chessboard (drag and click), with our own click-to-move,
   legal-move dots, promotion picker and check highlighting.
 * **No cloud AI**: explanations, hints and coaching are generated from verified
   board facts and engine lines. Nothing is sent anywhere.
